@@ -1,3 +1,9 @@
+# Godot
+This is the standards for the usage of the Godot engine, this might change with time.
+
+## inspector
+try to use the inspector the minimum possible. Since it's easier to make change in the code.
+
 # GDscript
 This is the standards for the GDscript code, this might change with time.
 
