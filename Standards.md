@@ -9,8 +9,8 @@ Every signal name must finish with _signal. Ex:
 
 ```signal example_signal```
 
-## callback function
-Every function that's call from a extern node or every callback function must have two _ on each side of the name. Ex:
+## private function
+Every function only call by the node must have two _ on each side of the name. Ex:
 
 ``` func __example__(): ```
 
