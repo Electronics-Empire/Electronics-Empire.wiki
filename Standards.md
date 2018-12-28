@@ -4,15 +4,19 @@ This is the standards for the usage of the Godot engine, this might change with 
 # GDscript
 This is the standards for the GDscript code, this might change with time.
 
-## signal
+## Signals
 Every signal name must finish with _signal. Ex:
 
 ```signal example_signal```
 
-## private function
-Every function only call by the node must have two _ on each side of the name. Ex:
-
+## Private function
+Every private function must have two "_" on each side of the name. 
+Ex:
 ``` func __example__(): ```
 
 ## Node Connection
-the connection between node is always from a parent to the child. the child never connect or call a function to a parent node. There's can be exception.
+```
+self.connect(child)
+child.bar(foo)
+```
+The connection between node is always from a parent to the child. The child should never connect or call a function of a parent node. The child should instead use signals for interacting with his parent. 
