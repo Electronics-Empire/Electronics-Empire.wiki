@@ -23,4 +23,4 @@ child.bar(foo)
 The connection between node is always from a parent to the child. The child should never connect or call a function of a parent node. The child should instead use signals for interacting with his parent. \
 
 ## Classe attribute
-each classe attribute must be precede by `self.`. ex: `self.example = 3`
+each class attribute must be precede by `self.`. Ex: `self.example = 3`
