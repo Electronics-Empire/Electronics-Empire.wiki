@@ -122,7 +122,7 @@ ex:
 
 the BR100 interpreter jump to the line 10.
 
-## jump if equal
+### jump if equal
 
 allow the BR100 module to jump to a line only if the status register equal bit is set to 1.
 
