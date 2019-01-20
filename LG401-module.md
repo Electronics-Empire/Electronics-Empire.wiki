@@ -2,7 +2,9 @@
 ## Specification
 
 clock time: 10 sec
+
 health: 100
+
 damage: 50
 
 ## instruction set
