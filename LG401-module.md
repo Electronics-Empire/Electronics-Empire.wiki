@@ -29,7 +29,7 @@ allow the LG401 module to attack on the tile in front of him.
 
 ### rot
 
-allow the player to rotate.
+allow the LG401 module to rotate.
 
 `rot [direction]`
 
