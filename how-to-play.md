@@ -1,0 +1,1 @@
+for now, this game work in multiplayer only. You can play in a LAN network or use hamachi to play over the internet.
